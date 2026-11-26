@@ -1,8 +1,8 @@
 {
-  "trained_on_rows": 4992,
+  "trained_on_rows": 4993,
   "data_start": "2013-03-27",
-  "data_end": "2026-11-25",
-  "last_known_price": 5393.571345,
+  "data_end": "2026-11-26",
+  "last_known_price": 5514.728351,
   "horizons_trained": [
     1,
     2,
@@ -66,81 +66,81 @@
   ],
   "evaluation": {
     "1": {
-      "raw_model_mae_egp": 14.94,
-      "calibrated_mae_egp": 14.89,
-      "baseline_mae_egp": 14.89,
+      "raw_model_mae_egp": 14.97,
+      "calibrated_mae_egp": 14.93,
+      "baseline_mae_egp": 14.93,
       "improvement_vs_baseline_pct": 0.0,
       "blend_alpha": 0.0,
       "band_scale": 1.0,
-      "rmse_egp": 40.71,
+      "rmse_egp": 40.75,
       "mape_pct": 0.62,
       "directional_accuracy_pct": 9.6,
-      "quantile_coverage_pct": 80.3
+      "quantile_coverage_pct": 80.0
     },
     "7": {
-      "raw_model_mae_egp": 46.55,
-      "calibrated_mae_egp": 45.28,
-      "baseline_mae_egp": 45.48,
-      "improvement_vs_baseline_pct": 0.4,
-      "blend_alpha": 0.3,
-      "band_scale": 0.9,
-      "rmse_egp": 105.84,
+      "raw_model_mae_egp": 46.33,
+      "calibrated_mae_egp": 45.22,
+      "baseline_mae_egp": 45.46,
+      "improvement_vs_baseline_pct": 0.5,
+      "blend_alpha": 0.35,
+      "band_scale": 0.8,
+      "rmse_egp": 106.05,
       "mape_pct": 1.9,
-      "directional_accuracy_pct": 52.4,
-      "quantile_coverage_pct": 81.1
+      "directional_accuracy_pct": 52.9,
+      "quantile_coverage_pct": 78.8
     },
     "30": {
-      "raw_model_mae_egp": 109.29,
-      "calibrated_mae_egp": 100.53,
-      "baseline_mae_egp": 100.67,
-      "improvement_vs_baseline_pct": 0.1,
+      "raw_model_mae_egp": 112.86,
+      "calibrated_mae_egp": 100.58,
+      "baseline_mae_egp": 100.84,
+      "improvement_vs_baseline_pct": 0.3,
       "blend_alpha": 0.1,
-      "band_scale": 1.1,
-      "rmse_egp": 209.91,
+      "band_scale": 0.9,
+      "rmse_egp": 210.07,
       "mape_pct": 4.18,
-      "directional_accuracy_pct": 54.6,
-      "quantile_coverage_pct": 79.7
+      "directional_accuracy_pct": 54.1,
+      "quantile_coverage_pct": 78.7
     },
     "90": {
-      "raw_model_mae_egp": 215.13,
-      "calibrated_mae_egp": 209.52,
-      "baseline_mae_egp": 217.69,
-      "improvement_vs_baseline_pct": 3.8,
-      "blend_alpha": 0.5,
-      "band_scale": 1.5,
-      "rmse_egp": 393.31,
-      "mape_pct": 8.81,
-      "directional_accuracy_pct": 63.2,
-      "quantile_coverage_pct": 79.3
+      "raw_model_mae_egp": 233.6,
+      "calibrated_mae_egp": 212.87,
+      "baseline_mae_egp": 217.82,
+      "improvement_vs_baseline_pct": 2.3,
+      "blend_alpha": 0.2,
+      "band_scale": 2.3,
+      "rmse_egp": 402.16,
+      "mape_pct": 8.4,
+      "directional_accuracy_pct": 63.7,
+      "quantile_coverage_pct": 80.0
     },
     "180": {
-      "raw_model_mae_egp": 418.39,
-      "calibrated_mae_egp": 353.11,
-      "baseline_mae_egp": 358.49,
-      "improvement_vs_baseline_pct": 1.5,
+      "raw_model_mae_egp": 430.51,
+      "calibrated_mae_egp": 352.54,
+      "baseline_mae_egp": 358.74,
+      "improvement_vs_baseline_pct": 1.7,
       "blend_alpha": 0.1,
       "band_scale": 8.0,
-      "rmse_egp": 607.39,
-      "mape_pct": 13.13,
-      "directional_accuracy_pct": 71.9,
-      "quantile_coverage_pct": 79.8
+      "rmse_egp": 605.78,
+      "mape_pct": 13.18,
+      "directional_accuracy_pct": 68.6,
+      "quantile_coverage_pct": 77.0
     },
     "365": {
-      "raw_model_mae_egp": 412.71,
-      "calibrated_mae_egp": 412.11,
-      "baseline_mae_egp": 632.76,
-      "improvement_vs_baseline_pct": 34.9,
+      "raw_model_mae_egp": 407.36,
+      "calibrated_mae_egp": 407.0,
+      "baseline_mae_egp": 632.41,
+      "improvement_vs_baseline_pct": 35.6,
       "blend_alpha": 0.95,
-      "band_scale": 8.0,
-      "rmse_egp": 534.89,
-      "mape_pct": 29.47,
-      "directional_accuracy_pct": 82.6,
-      "quantile_coverage_pct": 42.5
+      "band_scale": 7.8,
+      "rmse_egp": 532.43,
+      "mape_pct": 28.72,
+      "directional_accuracy_pct": 83.0,
+      "quantile_coverage_pct": 33.9
     }
   },
   "deployment_calibration": {
     "1": {
-      "blend_alpha": 0.1,
+      "blend_alpha": 0.15,
       "band_scale": 0.7
     },
     "7": {
