@@ -1,7 +1,7 @@
 {
-  "trained_on_rows": 4995,
+  "trained_on_rows": 4996,
   "data_start": "2013-03-27",
-  "data_end": "2026-11-28",
+  "data_end": "2026-11-29",
   "last_known_price": 5599.497851,
   "horizons_trained": [
     1,
@@ -66,7 +66,7 @@
   ],
   "evaluation": {
     "1": {
-      "raw_model_mae_egp": 15.16,
+      "raw_model_mae_egp": 15.11,
       "calibrated_mae_egp": 14.95,
       "baseline_mae_egp": 14.95,
       "improvement_vs_baseline_pct": 0.0,
@@ -75,72 +75,72 @@
       "rmse_egp": 40.79,
       "mape_pct": 0.62,
       "directional_accuracy_pct": 9.6,
-      "quantile_coverage_pct": 80.8
+      "quantile_coverage_pct": 80.6
     },
     "7": {
-      "raw_model_mae_egp": 47.12,
-      "calibrated_mae_egp": 45.28,
-      "baseline_mae_egp": 45.61,
-      "improvement_vs_baseline_pct": 0.7,
-      "blend_alpha": 0.3,
+      "raw_model_mae_egp": 46.18,
+      "calibrated_mae_egp": 45.25,
+      "baseline_mae_egp": 45.67,
+      "improvement_vs_baseline_pct": 0.9,
+      "blend_alpha": 0.4,
       "band_scale": 0.9,
-      "rmse_egp": 106.21,
+      "rmse_egp": 106.1,
       "mape_pct": 1.9,
-      "directional_accuracy_pct": 53.8,
-      "quantile_coverage_pct": 81.5
+      "directional_accuracy_pct": 54.2,
+      "quantile_coverage_pct": 81.9
     },
     "30": {
-      "raw_model_mae_egp": 110.94,
-      "calibrated_mae_egp": 100.92,
-      "baseline_mae_egp": 101.23,
+      "raw_model_mae_egp": 113.92,
+      "calibrated_mae_egp": 101.04,
+      "baseline_mae_egp": 101.3,
       "improvement_vs_baseline_pct": 0.3,
-      "blend_alpha": 0.15,
-      "band_scale": 1.1,
-      "rmse_egp": 210.44,
-      "mape_pct": 4.19,
-      "directional_accuracy_pct": 53.5,
-      "quantile_coverage_pct": 81.3
+      "blend_alpha": 0.1,
+      "band_scale": 1.0,
+      "rmse_egp": 210.95,
+      "mape_pct": 4.18,
+      "directional_accuracy_pct": 54.8,
+      "quantile_coverage_pct": 79.5
     },
     "90": {
-      "raw_model_mae_egp": 215.54,
-      "calibrated_mae_egp": 200.08,
-      "baseline_mae_egp": 218.11,
-      "improvement_vs_baseline_pct": 8.3,
-      "blend_alpha": 0.5,
-      "band_scale": 1.5,
-      "rmse_egp": 390.7,
-      "mape_pct": 8.6,
-      "directional_accuracy_pct": 65.7,
-      "quantile_coverage_pct": 79.8
+      "raw_model_mae_egp": 234.67,
+      "calibrated_mae_egp": 213.39,
+      "baseline_mae_egp": 218.22,
+      "improvement_vs_baseline_pct": 2.2,
+      "blend_alpha": 0.25,
+      "band_scale": 1.6,
+      "rmse_egp": 403.54,
+      "mape_pct": 8.53,
+      "directional_accuracy_pct": 63.6,
+      "quantile_coverage_pct": 80.0
     },
     "180": {
-      "raw_model_mae_egp": 386.16,
-      "calibrated_mae_egp": 350.68,
-      "baseline_mae_egp": 359.14,
-      "improvement_vs_baseline_pct": 2.4,
-      "blend_alpha": 0.2,
+      "raw_model_mae_egp": 418.47,
+      "calibrated_mae_egp": 352.77,
+      "baseline_mae_egp": 359.26,
+      "improvement_vs_baseline_pct": 1.8,
+      "blend_alpha": 0.1,
       "band_scale": 8.0,
-      "rmse_egp": 598.4,
-      "mape_pct": 13.58,
-      "directional_accuracy_pct": 68.2,
-      "quantile_coverage_pct": 74.7
+      "rmse_egp": 605.89,
+      "mape_pct": 13.15,
+      "directional_accuracy_pct": 69.7,
+      "quantile_coverage_pct": 71.8
     },
     "365": {
-      "raw_model_mae_egp": 441.28,
-      "calibrated_mae_egp": 441.28,
-      "baseline_mae_egp": 632.27,
-      "improvement_vs_baseline_pct": 30.2,
+      "raw_model_mae_egp": 416.38,
+      "calibrated_mae_egp": 416.38,
+      "baseline_mae_egp": 632.18,
+      "improvement_vs_baseline_pct": 34.1,
       "blend_alpha": 1.0,
-      "band_scale": 6.6,
-      "rmse_egp": 562.91,
-      "mape_pct": 30.74,
-      "directional_accuracy_pct": 84.1,
-      "quantile_coverage_pct": 57.7
+      "band_scale": 7.9,
+      "rmse_egp": 532.19,
+      "mape_pct": 30.57,
+      "directional_accuracy_pct": 82.9,
+      "quantile_coverage_pct": 46.5
     }
   },
   "deployment_calibration": {
     "1": {
-      "blend_alpha": 0.15,
+      "blend_alpha": 0.1,
       "band_scale": 0.7
     },
     "7": {
