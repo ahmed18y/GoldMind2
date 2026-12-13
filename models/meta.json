@@ -1,7 +1,7 @@
 {
-  "trained_on_rows": 5009,
+  "trained_on_rows": 5010,
   "data_start": "2013-03-27",
-  "data_end": "2026-12-12",
+  "data_end": "2026-12-13",
   "last_known_price": 5706.583987,
   "horizons_trained": [
     1,
@@ -66,82 +66,82 @@
   ],
   "evaluation": {
     "1": {
-      "raw_model_mae_egp": 15.22,
+      "raw_model_mae_egp": 15.17,
       "calibrated_mae_egp": 15.08,
       "baseline_mae_egp": 15.08,
       "improvement_vs_baseline_pct": 0.0,
       "blend_alpha": 0.0,
-      "band_scale": 0.9,
+      "band_scale": 1.0,
       "rmse_egp": 40.9,
       "mape_pct": 0.62,
       "directional_accuracy_pct": 9.6,
-      "quantile_coverage_pct": 79.1
+      "quantile_coverage_pct": 78.9
     },
     "7": {
-      "raw_model_mae_egp": 47.36,
-      "calibrated_mae_egp": 45.84,
-      "baseline_mae_egp": 45.86,
+      "raw_model_mae_egp": 47.4,
+      "calibrated_mae_egp": 45.87,
+      "baseline_mae_egp": 45.88,
       "improvement_vs_baseline_pct": 0.0,
       "blend_alpha": 0.1,
-      "band_scale": 0.8,
-      "rmse_egp": 106.48,
+      "band_scale": 1.0,
+      "rmse_egp": 106.4,
       "mape_pct": 1.89,
-      "directional_accuracy_pct": 50.9,
-      "quantile_coverage_pct": 79.0
+      "directional_accuracy_pct": 50.3,
+      "quantile_coverage_pct": 81.1
     },
     "30": {
-      "raw_model_mae_egp": 112.61,
-      "calibrated_mae_egp": 102.51,
-      "baseline_mae_egp": 102.54,
-      "improvement_vs_baseline_pct": 0.0,
+      "raw_model_mae_egp": 119.4,
+      "calibrated_mae_egp": 102.42,
+      "baseline_mae_egp": 102.52,
+      "improvement_vs_baseline_pct": 0.1,
       "blend_alpha": 0.05,
-      "band_scale": 1.5,
-      "rmse_egp": 212.63,
-      "mape_pct": 4.19,
-      "directional_accuracy_pct": 54.3,
-      "quantile_coverage_pct": 80.6
+      "band_scale": 1.8,
+      "rmse_egp": 212.55,
+      "mape_pct": 4.18,
+      "directional_accuracy_pct": 53.5,
+      "quantile_coverage_pct": 80.1
     },
     "90": {
-      "raw_model_mae_egp": 235.1,
-      "calibrated_mae_egp": 216.33,
-      "baseline_mae_egp": 219.65,
-      "improvement_vs_baseline_pct": 1.5,
+      "raw_model_mae_egp": 235.12,
+      "calibrated_mae_egp": 216.81,
+      "baseline_mae_egp": 219.81,
+      "improvement_vs_baseline_pct": 1.4,
       "blend_alpha": 0.2,
-      "band_scale": 1.8,
-      "rmse_egp": 408.01,
-      "mape_pct": 8.27,
-      "directional_accuracy_pct": 62.9,
-      "quantile_coverage_pct": 80.2
+      "band_scale": 8.0,
+      "rmse_egp": 407.99,
+      "mape_pct": 8.34,
+      "directional_accuracy_pct": 62.5,
+      "quantile_coverage_pct": 79.9
     },
     "180": {
-      "raw_model_mae_egp": 415.7,
-      "calibrated_mae_egp": 354.75,
-      "baseline_mae_egp": 360.15,
-      "improvement_vs_baseline_pct": 1.5,
-      "blend_alpha": 0.1,
+      "raw_model_mae_egp": 400.59,
+      "calibrated_mae_egp": 346.42,
+      "baseline_mae_egp": 360.19,
+      "improvement_vs_baseline_pct": 3.8,
+      "blend_alpha": 0.3,
       "band_scale": 8.0,
-      "rmse_egp": 608.79,
-      "mape_pct": 13.07,
-      "directional_accuracy_pct": 64.1,
-      "quantile_coverage_pct": 77.0
+      "rmse_egp": 582.69,
+      "mape_pct": 14.59,
+      "directional_accuracy_pct": 69.1,
+      "quantile_coverage_pct": 75.0
     },
     "365": {
-      "raw_model_mae_egp": 435.96,
-      "calibrated_mae_egp": 435.38,
-      "baseline_mae_egp": 630.19,
-      "improvement_vs_baseline_pct": 30.9,
-      "blend_alpha": 0.95,
+      "raw_model_mae_egp": 466.58,
+      "calibrated_mae_egp": 462.31,
+      "baseline_mae_egp": 630.12,
+      "improvement_vs_baseline_pct": 26.6,
+      "blend_alpha": 0.85,
       "band_scale": 8.0,
-      "rmse_egp": 563.59,
-      "mape_pct": 30.85,
+      "rmse_egp": 590.88,
+      "mape_pct": 31.57,
       "directional_accuracy_pct": 82.8,
-      "quantile_coverage_pct": 46.8
+      "quantile_coverage_pct": 47.4
     }
   },
   "deployment_calibration": {
     "1": {
       "blend_alpha": 0.15,
-      "band_scale": 1.0
+      "band_scale": 0.7
     },
     "7": {
       "blend_alpha": 1.0,
