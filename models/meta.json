@@ -1,8 +1,8 @@
 {
-  "trained_on_rows": 5015,
+  "trained_on_rows": 5019,
   "data_start": "2013-03-27",
-  "data_end": "2026-12-18",
-  "last_known_price": 5562.566954,
+  "data_end": "2026-12-22",
+  "last_known_price": 5434.122534,
   "horizons_trained": [
     1,
     2,
@@ -66,81 +66,81 @@
   ],
   "evaluation": {
     "1": {
-      "raw_model_mae_egp": 15.47,
-      "calibrated_mae_egp": 15.2,
-      "baseline_mae_egp": 15.2,
+      "raw_model_mae_egp": 15.33,
+      "calibrated_mae_egp": 15.23,
+      "baseline_mae_egp": 15.23,
       "improvement_vs_baseline_pct": 0.0,
       "blend_alpha": 0.0,
-      "band_scale": 0.9,
-      "rmse_egp": 41.08,
+      "band_scale": 1.0,
+      "rmse_egp": 41.1,
       "mape_pct": 0.62,
       "directional_accuracy_pct": 9.6,
-      "quantile_coverage_pct": 79.0
+      "quantile_coverage_pct": 80.4
     },
     "7": {
-      "raw_model_mae_egp": 46.97,
-      "calibrated_mae_egp": 45.9,
-      "baseline_mae_egp": 45.95,
-      "improvement_vs_baseline_pct": 0.1,
-      "blend_alpha": 0.2,
-      "band_scale": 0.8,
-      "rmse_egp": 106.39,
-      "mape_pct": 1.89,
-      "directional_accuracy_pct": 51.3,
-      "quantile_coverage_pct": 79.1
-    },
-    "30": {
-      "raw_model_mae_egp": 116.23,
-      "calibrated_mae_egp": 102.7,
-      "baseline_mae_egp": 102.7,
+      "raw_model_mae_egp": 48.34,
+      "calibrated_mae_egp": 46.06,
+      "baseline_mae_egp": 46.06,
       "improvement_vs_baseline_pct": 0.0,
       "blend_alpha": 0.0,
-      "band_scale": 1.4,
-      "rmse_egp": 212.69,
+      "band_scale": 1.0,
+      "rmse_egp": 106.54,
+      "mape_pct": 1.89,
+      "directional_accuracy_pct": 0.0,
+      "quantile_coverage_pct": 80.7
+    },
+    "30": {
+      "raw_model_mae_egp": 119.17,
+      "calibrated_mae_egp": 102.75,
+      "baseline_mae_egp": 102.75,
+      "improvement_vs_baseline_pct": 0.0,
+      "blend_alpha": 0.0,
+      "band_scale": 1.7,
+      "rmse_egp": 212.66,
       "mape_pct": 4.19,
       "directional_accuracy_pct": 0.0,
-      "quantile_coverage_pct": 80.2
+      "quantile_coverage_pct": 80.4
     },
     "90": {
-      "raw_model_mae_egp": 228.42,
-      "calibrated_mae_egp": 215.78,
-      "baseline_mae_egp": 220.54,
-      "improvement_vs_baseline_pct": 2.2,
+      "raw_model_mae_egp": 235.74,
+      "calibrated_mae_egp": 215.18,
+      "baseline_mae_egp": 221.17,
+      "improvement_vs_baseline_pct": 2.7,
       "blend_alpha": 0.25,
-      "band_scale": 1.7,
-      "rmse_egp": 406.01,
-      "mape_pct": 8.36,
-      "directional_accuracy_pct": 64.8,
-      "quantile_coverage_pct": 80.2
+      "band_scale": 8.0,
+      "rmse_egp": 403.7,
+      "mape_pct": 8.53,
+      "directional_accuracy_pct": 63.9,
+      "quantile_coverage_pct": 66.9
     },
     "180": {
-      "raw_model_mae_egp": 427.34,
-      "calibrated_mae_egp": 354.51,
-      "baseline_mae_egp": 360.17,
+      "raw_model_mae_egp": 439.09,
+      "calibrated_mae_egp": 354.19,
+      "baseline_mae_egp": 359.98,
       "improvement_vs_baseline_pct": 1.6,
       "blend_alpha": 0.1,
       "band_scale": 8.0,
-      "rmse_egp": 605.69,
-      "mape_pct": 13.15,
-      "directional_accuracy_pct": 68.8,
-      "quantile_coverage_pct": 74.2
+      "rmse_egp": 605.67,
+      "mape_pct": 13.13,
+      "directional_accuracy_pct": 66.9,
+      "quantile_coverage_pct": 64.4
     },
     "365": {
-      "raw_model_mae_egp": 462.61,
-      "calibrated_mae_egp": 462.16,
-      "baseline_mae_egp": 629.64,
-      "improvement_vs_baseline_pct": 26.6,
-      "blend_alpha": 0.95,
-      "band_scale": 3.2,
-      "rmse_egp": 592.48,
-      "mape_pct": 31.99,
-      "directional_accuracy_pct": 82.8,
-      "quantile_coverage_pct": 30.5
+      "raw_model_mae_egp": 453.88,
+      "calibrated_mae_egp": 452.8,
+      "baseline_mae_egp": 629.39,
+      "improvement_vs_baseline_pct": 28.1,
+      "blend_alpha": 0.9,
+      "band_scale": 8.0,
+      "rmse_egp": 589.69,
+      "mape_pct": 30.18,
+      "directional_accuracy_pct": 82.6,
+      "quantile_coverage_pct": 60.9
     }
   },
   "deployment_calibration": {
     "1": {
-      "blend_alpha": 0.1,
+      "blend_alpha": 0.15,
       "band_scale": 0.7
     },
     "7": {
